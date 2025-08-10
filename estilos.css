@@ -1,0 +1,105 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    background-color: rgb(145, 23, 23);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+
+h1{
+    color: black;
+    text-align: center;
+    padding: 20px;
+   
+}
+
+.contenedor{
+    width: 800px;
+    height: 500px;
+    display: flex;
+    background-color: wheat;
+    border: 2px solid black;
+    
+}
+
+
+.cuadrado1{
+    width: 120px;
+    height: 100px;
+    background-color: rgb(190, 25, 160);
+    top:200px;
+    left: 350px;
+    position: relative;
+    animation: colores 20s infinite;
+}
+.cuadrado2{
+    width: 120px;
+    height: 100px;
+    background-color: rgb(25, 25, 190);
+    left: 0;
+    top:0;
+
+  
+    position: relative;
+    animation: mover 10s infinite;
+    
+}
+
+
+@keyframes colores {
+    0%{
+        background-color:blue ;
+    }
+
+    25%{
+        background-color: red;
+
+    }
+
+    50%{
+        background-color: yellow;
+    }
+    75%{
+        background-color: aqua;
+    }
+
+    100%{
+        background-color: blueviolet;
+    }
+    
+}
+
+@keyframes mover{
+    0% {
+        top: 30px;
+      
+    }
+    25% {
+        top:20px;
+        left: 200px;
+    }
+    50% {
+        top: 20px;
+        left: 500px;
+    }
+    75%{
+        top: 80px;
+        /* left: 500px; */
+        left: 50px;
+    }
+    100%{
+        top:150px;
+        right: 100px;
+
+    }
+
+}
+    
